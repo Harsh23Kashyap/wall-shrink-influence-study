@@ -1,0 +1,9 @@
+Inline check, 2026-12-02, seeds 100 to 129, segment budget 60, printed output copied verbatim (no receipt; command in results/exposure-ledger.md).
+60 G area 507.06666666666666 gold 0.685 closed 30
+60 SID area 408.73333333333335 gold 0.813 closed 30
+60 SID5 area 390.6333333333333 gold 0.803 closed 30
+60 SID20 area 314.53333333333336 gold 0.749 closed 30
+SID5 SID -0.01 0.157 5 2 106
+SID20 SID -0.064 0.206 3 9 182
+SID G 0.128 0.189 19 4 154
+Columns of the last three lines: variant a, variant b, mean paired difference a minus b in nearby-gold fraction, sd, maps a higher, maps b higher, maps needed for a 95% half-width of 0.03.

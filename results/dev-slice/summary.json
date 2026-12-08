@@ -1,0 +1,69 @@
+{
+ "n_maps": 30,
+ "G": {
+  "mean_area": 983.1,
+  "mean_segments": 100,
+  "closed": 30
+ },
+ "GI": {
+  "mean_area": 976,
+  "mean_segments": 100,
+  "closed": 30
+ },
+ "S": {
+  "mean_area": 727.1333333333333,
+  "mean_segments": 100,
+  "closed": 30
+ },
+ "SD": {
+  "mean_area": 727.1333333333333,
+  "mean_segments": 100,
+  "closed": 30
+ },
+ "SI": {
+  "mean_area": 726.7333333333333,
+  "mean_segments": 100,
+  "closed": 30
+ },
+ "SID": {
+  "mean_area": 726.7333333333333,
+  "mean_segments": 100,
+  "closed": 30
+ },
+ "SID5": {
+  "mean_area": 724.1333333333333,
+  "mean_segments": 100,
+  "closed": 30
+ },
+ "sid_area_smaller_than_g": 30,
+ "maps_with_nearby_gold": 30,
+ "SID_minus_G": {
+  "mean": -0.06636752136752137,
+  "sd": 0.10887637378589411,
+  "a_higher": 1,
+  "b_higher": 12,
+  "n_for_halfwidth_0.03": 51
+ },
+ "SID5_minus_SID": {
+  "mean": 0.0,
+  "sd": 0.0,
+  "a_higher": 0,
+  "b_higher": 0,
+  "n_for_halfwidth_0.03": null
+ },
+ "SID_minus_SD": {
+  "mean": 0.0,
+  "sd": 0.0,
+  "a_higher": 0,
+  "b_higher": 0,
+  "n_for_halfwidth_0.03": null
+ },
+ "mean_flips": {
+  "SID": 5.3,
+  "SID5": 9.566666666666666
+ },
+ "mean_steps": {
+  "SID": 25,
+  "SID5": 27.433333333333334
+ }
+}

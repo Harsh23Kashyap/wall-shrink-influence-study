@@ -1,0 +1,14 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- python3 ./scripts/receipt.py ./results/eval-receipt.json.gz -- python3 ./scripts/run_eval.py",
+ "started": "2026-12-02T07:40:32+0530",
+ "finished": "2026-12-02T07:43:50+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/eval/maps.jsonl",
+  "results/eval/progress.jsonl",
+  "results/eval/summary.json",
+  "results/eval-receipt.json.gz"
+ ],
+ "receipts": 1
+}

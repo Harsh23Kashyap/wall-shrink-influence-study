@@ -1,0 +1,294 @@
+{
+ "validator": "validate/validate_eval.py",
+ "inputs": {
+  "results/eval/maps.jsonl": "cfdb66c1ffa31e580b0b4a0be31df230c2fb19039772297bcdff2824ba208186",
+  "results/eval/summary.json": "8d764c27ee87f2f29231e2cd3f5d55e448e7d055f682b46e016b6413322e87e5",
+  "results/eval/progress.jsonl": "6409f4d78e92212488e72409b9b60df0bd7aa4d880d4c466c2979b663757a8d8",
+  "results/freeze.json": "e42f6242c697602414d0adff35681b7cf051b10dfc87b7379194f4219d94525b"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "row count is 106",
+   "ok": true,
+   "detail": "106 rows"
+  },
+  {
+   "name": "seeds are 10000 to 10105 in order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "progress file lists the same seeds",
+   "ok": true,
+   "detail": "106 progress rows"
+  },
+  {
+   "name": "per-row identities (fraction, area per segment, bounds, shared nearby gold)",
+   "ok": true,
+   "detail": "0 problems"
+  },
+  {
+   "name": "n_maps and n_scored match summary",
+   "ok": true,
+   "detail": "recomputed 106 maps, 106 scored"
+  },
+  {
+   "name": "closure counts match summary",
+   "ok": true,
+   "detail": "{\"G\": 106, \"GI\": 106, \"S\": 106, \"SD\": 106, \"SI\": 106, \"SID\": 106, \"SID5\": 106}"
+  },
+  {
+   "name": "primary endpoint recomputed matches summary",
+   "ok": true,
+   "detail": "mean +0.0072, 95% [-0.0079, +0.0223], discordant 17+4"
+  },
+  {
+   "name": "primary verdict by the protocol rule matches summary",
+   "ok": true,
+   "detail": "tie"
+  },
+  {
+   "name": "mechanism check matches summary",
+   "ok": true,
+   "detail": "mean +22.02"
+  },
+  {
+   "name": "secondary SID_minus_G matches summary",
+   "ok": true,
+   "detail": "mean +0.1471"
+  },
+  {
+   "name": "secondary SID_minus_S matches summary",
+   "ok": true,
+   "detail": "mean +0.1887"
+  },
+  {
+   "name": "secondary SID_minus_SI matches summary",
+   "ok": true,
+   "detail": "mean +0.0176"
+  },
+  {
+   "name": "secondary SI_minus_S matches summary",
+   "ok": true,
+   "detail": "mean +0.1711"
+  },
+  {
+   "name": "secondary GI_minus_G matches summary",
+   "ok": true,
+   "detail": "mean +0.1315"
+  },
+  {
+   "name": "secondary SID_minus_G_area matches summary",
+   "ok": true,
+   "detail": "mean -110.5849"
+  },
+  {
+   "name": "sealed files unchanged since freeze.json",
+   "ok": true,
+   "detail": "6 of 6 match"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap rows 3 and 40",
+   "rejected": true,
+   "failed_checks": [
+    "seeds are 10000 to 10105 in order, no duplicates"
+   ]
+  },
+  {
+   "name": "score change: one SID5 map gains one enclosed gold cell, consistent fraction",
+   "rejected": true,
+   "failed_checks": [
+    "primary endpoint recomputed matches summary"
+   ]
+  },
+  {
+   "name": "score change: one SID gold_fraction raised by 0.1 without its count",
+   "rejected": true,
+   "failed_checks": [
+    "per-row identities (fraction, area per segment, bounds, shared nearby gold)"
+   ]
+  },
+  {
+   "name": "membership change: drop seed 10050",
+   "rejected": true,
+   "failed_checks": [
+    "row count is 106",
+    "seeds are 10000 to 10105 in order, no duplicates",
+    "n_maps and n_scored match summary",
+    "closure counts match summary",
+    "primary endpoint recomputed matches summary",
+    "mechanism check matches summary",
+    "secondary SID_minus_G matches summary",
+    "secondary SID_minus_S matches summary",
+    "secondary SID_minus_SI matches summary",
+    "secondary SI_minus_S matches summary",
+    "secondary GI_minus_G matches summary",
+    "secondary SID_minus_G_area matches summary"
+   ]
+  },
+  {
+   "name": "membership change: replace seed 10050 with a copy of 10049",
+   "rejected": true,
+   "failed_checks": [
+    "secondary SID_minus_G matches summary",
+    "secondary SID_minus_S matches summary",
+    "secondary SI_minus_S matches summary",
+    "secondary GI_minus_G matches summary",
+    "secondary SID_minus_G_area matches summary"
+   ]
+  },
+  {
+   "name": "label flip: swap SID5 and SID on seed 10006",
+   "rejected": true,
+   "failed_checks": [
+    "primary endpoint recomputed matches summary",
+    "mechanism check matches summary",
+    "secondary SID_minus_G matches summary",
+    "secondary SID_minus_S matches summary",
+    "secondary SID_minus_SI matches summary",
+    "secondary SID_minus_G_area matches summary"
+   ]
+  }
+ ],
+ "recomputed": {
+  "n_maps": 106,
+  "n_scored": 106,
+  "n_excluded_no_gold": 0,
+  "closed": {
+   "G": 106,
+   "GI": 106,
+   "S": 106,
+   "SD": 106,
+   "SI": 106,
+   "SID": 106,
+   "SID5": 106
+  },
+  "primary": {
+   "n": 106,
+   "mean": 0.007171292816263316,
+   "sd": 0.07937718221030818,
+   "ci95": [
+    -0.007939902419163942,
+    0.02228248805169057
+   ],
+   "ci90": [
+    -0.005511317470613133,
+    0.019853903103139763
+   ],
+   "a_higher": 17,
+   "b_higher": 4,
+   "verdict": "tie"
+  },
+  "primary_endpoint": 0.007171292816263316,
+  "mechanism_flips": {
+   "n": 106,
+   "mean": 22.0188679245283,
+   "sd": 35.721137168502366,
+   "ci95": [
+    15.218562562786477,
+    28.819173286270125
+   ],
+   "ci90": [
+    16.311468781637842,
+    27.72626706741876
+   ],
+   "a_higher": 75,
+   "b_higher": 15
+  },
+  "secondary": {
+   "SID_minus_G": {
+    "n": 106,
+    "mean": 0.14706557137846932,
+    "sd": 0.16839073130238752,
+    "ci95": [
+     0.11500868619193139,
+     0.17912245656500725
+    ],
+    "ci90": [
+     0.1201606855969107,
+     0.17397045716002793
+    ],
+    "a_higher": 75,
+    "b_higher": 9
+   },
+   "SID_minus_S": {
+    "n": 106,
+    "mean": 0.18869199855968943,
+    "sd": 0.16524107268904523,
+    "ci95": [
+     0.15723472027410018,
+     0.22014927684527869
+    ],
+    "ci90": [
+     0.16229035428428418,
+     0.2150936428350947
+    ],
+    "a_higher": 86,
+    "b_higher": 1
+   },
+   "SID_minus_SI": {
+    "n": 106,
+    "mean": 0.01756320527970449,
+    "sd": 0.06719918996904975,
+    "ci95": [
+     0.0047703591366600635,
+     0.030356051422748918
+    ],
+    "ci90": [
+     0.006826352266792204,
+     0.028300058292616777
+    ],
+    "a_higher": 17,
+    "b_higher": 6
+   },
+   "SI_minus_S": {
+    "n": 106,
+    "mean": 0.17112879327998493,
+    "sd": 0.16064746986907505,
+    "ci95": [
+     0.14054600848375468,
+     0.20171157807621518
+    ],
+    "ci90": [
+     0.14546109889743455,
+     0.1967964876625353
+    ],
+    "a_higher": 84,
+    "b_higher": 2
+   },
+   "GI_minus_G": {
+    "n": 106,
+    "mean": 0.13148366146642915,
+    "sd": 0.1669352777211904,
+    "ci95": [
+     0.09970385393129108,
+     0.1632634690015672
+    ],
+    "ci90": [
+     0.10481132299943828,
+     0.15815599993342003
+    ],
+    "a_higher": 69,
+    "b_higher": 7
+   },
+   "SID_minus_G_area": {
+    "n": 106,
+    "mean": -110.58490566037736,
+    "sd": 44.61280361265689,
+    "ci95": [
+     -119.07793560447992,
+     -102.0918757162748
+    ],
+    "ci90": [
+     -117.71298436346343,
+     -103.45682695729128
+    ],
+    "a_higher": 0,
+    "b_higher": 106
+   }
+  }
+ }
+}

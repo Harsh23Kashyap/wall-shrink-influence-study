@@ -1,0 +1,56 @@
+{
+ "paper": {
+  "title": "Wall-Building in RTS Games (GAMEON-NA 2008), read through: RTS AI Wall Building Research and Improvements (Chawan, DigiPen MS thesis, 2008, advisor D. E. Volper)",
+  "version": "DigiPen thesis PDF, Spring 2008, 62 pages; proceedings version not accessed",
+  "url": "https://www.digipen.edu/sites/default/files/public/docs/theses/abhishek-p-chawan-digipen-master-of-science-in-computer-science-thesis-rts-ai-wall-building-research-and-improvements.pdf",
+  "pdf_sha256": "adc4592efdecb97a01d42dcbf45df3ab87778e807d1933d6bd2c69acd49507f5"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract (p. 6)",
+  "Chapter II Wall Building definitions and criteria (pp. 15-18)",
+  "Chapter IV Greedy Algorithm (pp. 40-45)",
+  "Chapter V Improved Wall-Building Algorithm, analysis, shrinking, influence map, dynamic reference point (pp. 46-57)",
+  "Examples of implementation, Figures 26-29 (pp. 58-60)",
+  "Conclusion and Future Work (p. 61)",
+  "References (p. 62)"
+ ],
+ "pages_total": 62,
+ "pages_read": 28,
+ "pages_skimmed": 34,
+ "figures_total": 29,
+ "figures_inspected": [
+  "Figure 26 a/b (p. 58, as image)",
+  "Figure 28 a and 29 b (p. 60, as image)",
+  "Figure 27 a/b (p. 59, caption text only)",
+  "Figures 19-25 (pp. 44-57, caption text only)"
+ ],
+ "code": {
+  "repo": "none released",
+  "commit": "",
+  "license": "none",
+  "files_read": [
+   {
+    "path": "thesis p. 54 printed influence-map loop",
+    "lines": 40
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "thesis pp. 1-5, 7-14, 19-39",
+   "reason": "front matter, RTS background, Graham scan, flood fill, A*, convex hull, terrain analysis and predefined walls: skimmed, not part of the reproduced comparison"
+  },
+  {
+   "path": "GAMEON-NA 2008 proceedings paper",
+   "reason": "print-only; no open copy found"
+  }
+ ],
+ "open_questions": [
+  "Does the proceedings paper report the same three maps and numbers as the thesis?",
+  "Value of the large constant c and the exact cost-of-walling function u(n) (number of new wall nodes needed) are described in words only.",
+  "Initial wall size and acceptance threshold for the shrinking runs are not given numerically beyond wall segment counts 100 vs 103-104.",
+  "Figure 27 b and 29 b images were not inspected; numbers taken from captions.",
+  "The printed loop divides integer influence by 50, which truncates to zero in integer arithmetic for |influence| < 50; intended behavior unclear."
+ ]
+}

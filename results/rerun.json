@@ -1,0 +1,42 @@
+{
+ "label": "clean rerun",
+ "environment": "locked environment/.venv (CPython 3.13.14, from environment/uv.lock); no new build; python -B -I, PYTHONDONTWRITEBYTECODE=1, PYTHONNOUSERSITE=1, PYTHONHASHSEED=0; new output directory results/rerun/",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- env PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1 PYTHONHASHSEED=0 ./environment/.venv/bin/python -B -I ./scripts/clean_rerun.py",
+  "python3 -B validate/compare_rerun.py"
+ ],
+ "methods_rerun": [
+  "G",
+  "GI",
+  "S",
+  "SD",
+  "SI",
+  "SID",
+  "SID5 (SID is the control)"
+ ],
+ "compared": [
+  "results/eval/maps.jsonl sha256 (protocol rule)",
+  "results/eval/summary.json sha256",
+  "results/eval/progress.jsonl sha256"
+ ],
+ "sha256": {
+  "sealed": {
+   "maps.jsonl": "cfdb66c1ffa31e580b0b4a0be31df230c2fb19039772297bcdff2824ba208186",
+   "summary.json": "8d764c27ee87f2f29231e2cd3f5d55e448e7d055f682b46e016b6413322e87e5",
+   "progress.jsonl": "6409f4d78e92212488e72409b9b60df0bd7aa4d880d4c466c2979b663757a8d8"
+  },
+  "rerun": {
+   "maps.jsonl": "cfdb66c1ffa31e580b0b4a0be31df230c2fb19039772297bcdff2824ba208186",
+   "summary.json": "8d764c27ee87f2f29231e2cd3f5d55e448e7d055f682b46e016b6413322e87e5",
+   "progress.jsonl": "6409f4d78e92212488e72409b9b60df0bd7aa4d880d4c466c2979b663757a8d8"
+  }
+ },
+ "rows_compared": "106 of 106",
+ "rows_differing": [],
+ "excluded_fields": [],
+ "tolerances": {
+  "maps.jsonl": "exact (identical sha256)"
+ },
+ "matched": true,
+ "differences": []
+}

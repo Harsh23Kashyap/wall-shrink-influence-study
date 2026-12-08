@@ -1,0 +1,15 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["wallbuild-bench"],
+  "steps": [
+    {"name": "filter maps where SID5 is lower", "actions": [{"select": ["#filter", "lower"]}], "expect": [{"text": ["#sheet-h", "10022"]}]},
+    {"name": "compare G against SID", "actions": [{"select": ["#va", "G"]}, {"select": ["#vb", "SID"]}], "expect": [{"text": ["#result", "G:"]}]},
+    {"name": "open methods", "actions": [{"click": ".more details:nth-of-type(4) summary"}], "expect": [{"visible": ".more details:nth-of-type(4) p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 6
+}

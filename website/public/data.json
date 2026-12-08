@@ -1,0 +1,6758 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Multiplying the influence term by 5 did not change the nearby-gold fraction: over 106 of 106 maps the mean paired difference was +0.0072, 95% interval -0.0079 to +0.0223, a tie within plus or minus 0.05.",
+   "display_values": [
+    "5",
+    "106",
+    "+0.0072",
+    "-0.0079",
+    "+0.0223",
+    "0.05"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The 90% interval was -0.0055 to +0.0199, inside the preregistered tie margin.",
+   "display_values": [
+    "90",
+    "-0.0055",
+    "+0.0199"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The 95% half-width was 0.015 against a floor of 0.03, and 21 maps were discordant against a floor of 10 (SID5 higher on 17, lower on 4).",
+   "display_values": [
+    "95",
+    "0.015",
+    "0.03",
+    "21",
+    "10",
+    "17",
+    "4"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "The weight did change choices: SID5 had a mean of +22.0 more influence-changed removal steps per map, 95% interval +15.2 to +28.8.",
+   "display_values": [
+    "+22.0",
+    "+15.2",
+    "+28.8"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "All 7 variants closed their walls on 106 of 106 maps.",
+   "display_values": [
+    "7",
+    "106"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Shrinking with influence and dynamic reference enclosed more nearby gold than greedy growing: +0.147, 95% interval +0.115 to +0.179.",
+   "display_values": [
+    "+0.147",
+    "+0.115",
+    "+0.179"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Compared with plain shrinking, SID was +0.189 (95% interval +0.157 to +0.220); the influence term alone gave +0.171 (+0.141 to +0.202) and the dynamic reference added +0.018 (+0.005 to +0.030).",
+   "display_values": [
+    "+0.189",
+    "+0.157",
+    "+0.220",
+    "+0.171",
+    "+0.141",
+    "+0.202",
+    "+0.018",
+    "+0.005",
+    "+0.030"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "Adding influence to greedy growing raised the gold fraction by +0.131 (95% interval +0.100 to +0.163).",
+   "display_values": [
+    "+0.131",
+    "+0.100",
+    "+0.163"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "SID walls enclosed 110.6 fewer interior cells than greedy growing (95% interval 102.1 to 119.1 fewer) and were smaller on 106 of 106 maps.",
+   "display_values": [
+    "110.6",
+    "102.1",
+    "119.1",
+    "106"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "At a 100-segment budget the endpoint could not be resolved: SID5 and SID gave identical gold fractions on 30 of 30 development maps, so the design moved to 60 segments before the seal.",
+   "display_values": [
+    "100",
+    "30",
+    "60"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "At 100 segments growing enclosed more nearby gold than shrinking on 12 of 30 development maps and less on 1; at 60 segments shrinking was higher on 19 of 30 and lower on 4, matching the thesis figures. The thesis does not report budget relative to gold distance, so this is a difference in setup.",
+   "display_values": [
+    "100",
+    "12",
+    "30",
+    "1",
+    "60",
+    "19",
+    "4"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "A separately written validator recomputed every reported number from the per-map file: 22 of 22 checks passed and 6 of 6 planted corruptions were rejected.",
+   "display_values": [
+    "22",
+    "6"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "A clean rerun in the locked environment reproduced the per-map results byte for byte (identical sha256).",
+   "display_values": [
+    "256"
+   ]
+  },
+  {
+   "id": "C14",
+   "text": "The maps are seeded synthetic 40 by 40 grids, not the thesis maps; no thesis maps or code were released.",
+   "display_values": [
+    "40"
+   ]
+  },
+  {
+   "id": "C15",
+   "text": "Other multipliers, other budgets and a novelty search were not run.",
+   "display_values": []
+  }
+ ],
+ "source_sha256": {
+  "results/eval/maps.jsonl": "cfdb66c1ffa31e580b0b4a0be31df230c2fb19039772297bcdff2824ba208186",
+  "results/eval/summary.json": "8d764c27ee87f2f29231e2cd3f5d55e448e7d055f682b46e016b6413322e87e5"
+ },
+ "variants": [
+  "G",
+  "GI",
+  "S",
+  "SD",
+  "SI",
+  "SID",
+  "SID5"
+ ],
+ "maps": [
+  {
+   "seed": 10000,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 553,
+    "nearby_gold": 10,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.9,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 449,
+    "nearby_gold": 10,
+    "gold_enclosed": 5,
+    "gold_fraction": 0.5,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 473,
+    "nearby_gold": 10,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.8,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 501,
+    "nearby_gold": 10,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.8,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 365,
+    "nearby_gold": 10,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.9,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 344,
+    "nearby_gold": 10,
+    "gold_enclosed": 10,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 356
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 303,
+    "nearby_gold": 10,
+    "gold_enclosed": 10,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 399
+   }
+  },
+  {
+   "seed": 10001,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 491,
+    "nearby_gold": 18,
+    "gold_enclosed": 17,
+    "gold_fraction": 0.9444444444444444,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 469,
+    "nearby_gold": 18,
+    "gold_enclosed": 17,
+    "gold_fraction": 0.9444444444444444,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 407,
+    "nearby_gold": 18,
+    "gold_enclosed": 17,
+    "gold_fraction": 0.9444444444444444,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 408,
+    "nearby_gold": 18,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.8333333333333334,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 415,
+    "nearby_gold": 18,
+    "gold_enclosed": 17,
+    "gold_fraction": 0.9444444444444444,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 379,
+    "nearby_gold": 18,
+    "gold_enclosed": 17,
+    "gold_fraction": 0.9444444444444444,
+    "closed": true,
+    "influence_flips": 145
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 376,
+    "nearby_gold": 18,
+    "gold_enclosed": 17,
+    "gold_fraction": 0.9444444444444444,
+    "closed": true,
+    "influence_flips": 148
+   }
+  },
+  {
+   "seed": 10002,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 476,
+    "nearby_gold": 12,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.75,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 501,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 403,
+    "nearby_gold": 12,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.75,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 58,
+    "interior_area": 391,
+    "nearby_gold": 12,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.8333333333333334,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 393,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 405,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 280
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 389,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 298
+   }
+  },
+  {
+   "seed": 10003,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 567,
+    "nearby_gold": 14,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7142857142857143,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 489,
+    "nearby_gold": 14,
+    "gold_enclosed": 14,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 491,
+    "nearby_gold": 14,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.5714285714285714,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 503,
+    "nearby_gold": 14,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.5,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 495,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 484,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true,
+    "influence_flips": 176
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 485,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true,
+    "influence_flips": 175
+   }
+  },
+  {
+   "seed": 10004,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 559,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 533,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 477,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 453,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 59,
+    "interior_area": 463,
+    "nearby_gold": 13,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.8461538461538461,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 485,
+    "nearby_gold": 13,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.8461538461538461,
+    "closed": true,
+    "influence_flips": 164
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 485,
+    "nearby_gold": 13,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.8461538461538461,
+    "closed": true,
+    "influence_flips": 166
+   }
+  },
+  {
+   "seed": 10005,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 455,
+    "nearby_gold": 14,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.42857142857142855,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 377,
+    "nearby_gold": 14,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6428571428571429,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 382,
+    "nearby_gold": 14,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.42857142857142855,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 416,
+    "nearby_gold": 14,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.5,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 365,
+    "nearby_gold": 14,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.7857142857142857,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 379,
+    "nearby_gold": 14,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.7857142857142857,
+    "closed": true,
+    "influence_flips": 331
+   },
+   "SID5": {
+    "wall_segments": 59,
+    "interior_area": 293,
+    "nearby_gold": 14,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.7857142857142857,
+    "closed": true,
+    "influence_flips": 420
+   }
+  },
+  {
+   "seed": 10006,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 520,
+    "nearby_gold": 15,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 548,
+    "nearby_gold": 15,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.9333333333333333,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 450,
+    "nearby_gold": 15,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 461,
+    "nearby_gold": 15,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 447,
+    "nearby_gold": 15,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.9333333333333333,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 448,
+    "nearby_gold": 15,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.9333333333333333,
+    "closed": true,
+    "influence_flips": 269
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 388,
+    "nearby_gold": 15,
+    "gold_enclosed": 15,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 334
+   }
+  },
+  {
+   "seed": 10007,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 498,
+    "nearby_gold": 15,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.7333333333333333,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 466,
+    "nearby_gold": 15,
+    "gold_enclosed": 15,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 58,
+    "interior_area": 430,
+    "nearby_gold": 15,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 454,
+    "nearby_gold": 15,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 434,
+    "nearby_gold": 15,
+    "gold_enclosed": 15,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 403,
+    "nearby_gold": 15,
+    "gold_enclosed": 15,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 313
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 394,
+    "nearby_gold": 15,
+    "gold_enclosed": 15,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 323
+   }
+  },
+  {
+   "seed": 10008,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 432,
+    "nearby_gold": 11,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.9090909090909091,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 435,
+    "nearby_gold": 11,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.9090909090909091,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 366,
+    "nearby_gold": 11,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.9090909090909091,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 373,
+    "nearby_gold": 11,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.9090909090909091,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 395,
+    "nearby_gold": 11,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.9090909090909091,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 402,
+    "nearby_gold": 11,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.9090909090909091,
+    "closed": true,
+    "influence_flips": 62
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 402,
+    "nearby_gold": 11,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.9090909090909091,
+    "closed": true,
+    "influence_flips": 62
+   }
+  },
+  {
+   "seed": 10009,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 559,
+    "nearby_gold": 16,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.75,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 425,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 453,
+    "nearby_gold": 16,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.75,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 431,
+    "nearby_gold": 16,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.625,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 424,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 422,
+    "nearby_gold": 16,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.9375,
+    "closed": true,
+    "influence_flips": 311
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 355,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 383
+   }
+  },
+  {
+   "seed": 10010,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 522,
+    "nearby_gold": 16,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.5625,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 484,
+    "nearby_gold": 16,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.75,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 440,
+    "nearby_gold": 16,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.5,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 398,
+    "nearby_gold": 16,
+    "gold_enclosed": 5,
+    "gold_fraction": 0.3125,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 421,
+    "nearby_gold": 16,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6875,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 394,
+    "nearby_gold": 16,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6875,
+    "closed": true,
+    "influence_flips": 296
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 373,
+    "nearby_gold": 16,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6875,
+    "closed": true,
+    "influence_flips": 319
+   }
+  },
+  {
+   "seed": 10011,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 544,
+    "nearby_gold": 19,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.5263157894736842,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 511,
+    "nearby_gold": 19,
+    "gold_enclosed": 17,
+    "gold_fraction": 0.8947368421052632,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 460,
+    "nearby_gold": 19,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.47368421052631576,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 401,
+    "nearby_gold": 19,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.5263157894736842,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 472,
+    "nearby_gold": 19,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.7368421052631579,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 464,
+    "nearby_gold": 19,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.7894736842105263,
+    "closed": true,
+    "influence_flips": 275
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 456,
+    "nearby_gold": 19,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.7894736842105263,
+    "closed": true,
+    "influence_flips": 284
+   }
+  },
+  {
+   "seed": 10012,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 537,
+    "nearby_gold": 16,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.75,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 507,
+    "nearby_gold": 16,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.75,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 59,
+    "interior_area": 463,
+    "nearby_gold": 16,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6875,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 441,
+    "nearby_gold": 16,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8125,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 58,
+    "interior_area": 456,
+    "nearby_gold": 16,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6875,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 56,
+    "interior_area": 434,
+    "nearby_gold": 16,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.875,
+    "closed": true,
+    "influence_flips": 154
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 440,
+    "nearby_gold": 16,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.9375,
+    "closed": true,
+    "influence_flips": 152
+   }
+  },
+  {
+   "seed": 10013,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 588,
+    "nearby_gold": 15,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.9333333333333333,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 584,
+    "nearby_gold": 15,
+    "gold_enclosed": 15,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 500,
+    "nearby_gold": 15,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.9333333333333333,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 500,
+    "nearby_gold": 15,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.9333333333333333,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 488,
+    "nearby_gold": 15,
+    "gold_enclosed": 15,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 463,
+    "nearby_gold": 15,
+    "gold_enclosed": 15,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 183
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 473,
+    "nearby_gold": 15,
+    "gold_enclosed": 15,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 173
+   }
+  },
+  {
+   "seed": 10014,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 583,
+    "nearby_gold": 14,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.9285714285714286,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 486,
+    "nearby_gold": 14,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.7857142857142857,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 477,
+    "nearby_gold": 14,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7142857142857143,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 488,
+    "nearby_gold": 14,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.5714285714285714,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 452,
+    "nearby_gold": 14,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.9285714285714286,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 450,
+    "nearby_gold": 14,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.9285714285714286,
+    "closed": true,
+    "influence_flips": 197
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 322,
+    "nearby_gold": 14,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.9285714285714286,
+    "closed": true,
+    "influence_flips": 321
+   }
+  },
+  {
+   "seed": 10015,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 599,
+    "nearby_gold": 13,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6923076923076923,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 584,
+    "nearby_gold": 13,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6923076923076923,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 489,
+    "nearby_gold": 13,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.46153846153846156,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 520,
+    "nearby_gold": 13,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.46153846153846156,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 488,
+    "nearby_gold": 13,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6153846153846154,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 481,
+    "nearby_gold": 13,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6153846153846154,
+    "closed": true,
+    "influence_flips": 158
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 455,
+    "nearby_gold": 13,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6153846153846154,
+    "closed": true,
+    "influence_flips": 184
+   }
+  },
+  {
+   "seed": 10016,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 536,
+    "nearby_gold": 15,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.7333333333333333,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 446,
+    "nearby_gold": 15,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8666666666666667,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 59,
+    "interior_area": 463,
+    "nearby_gold": 15,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.6666666666666666,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 480,
+    "nearby_gold": 15,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.6666666666666666,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 420,
+    "nearby_gold": 15,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8666666666666667,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 403,
+    "nearby_gold": 15,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8666666666666667,
+    "closed": true,
+    "influence_flips": 217
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 403,
+    "nearby_gold": 15,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8666666666666667,
+    "closed": true,
+    "influence_flips": 217
+   }
+  },
+  {
+   "seed": 10017,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 706,
+    "nearby_gold": 17,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.7058823529411765,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 575,
+    "nearby_gold": 17,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.8235294117647058,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 595,
+    "nearby_gold": 17,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6470588235294118,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 595,
+    "nearby_gold": 17,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6470588235294118,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 59,
+    "interior_area": 521,
+    "nearby_gold": 17,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.7647058823529411,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 543,
+    "nearby_gold": 17,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.7647058823529411,
+    "closed": true,
+    "influence_flips": 154
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 447,
+    "nearby_gold": 17,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.7647058823529411,
+    "closed": true,
+    "influence_flips": 248
+   }
+  },
+  {
+   "seed": 10018,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 440,
+    "nearby_gold": 16,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6875,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 484,
+    "nearby_gold": 16,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6875,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 354,
+    "nearby_gold": 16,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.625,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 337,
+    "nearby_gold": 16,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.5625,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 368,
+    "nearby_gold": 16,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.75,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 305,
+    "nearby_gold": 16,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.75,
+    "closed": true,
+    "influence_flips": 221
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 308,
+    "nearby_gold": 16,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.75,
+    "closed": true,
+    "influence_flips": 218
+   }
+  },
+  {
+   "seed": 10019,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 507,
+    "nearby_gold": 13,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.5384615384615384,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 533,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 407,
+    "nearby_gold": 13,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6923076923076923,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 370,
+    "nearby_gold": 13,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6923076923076923,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 410,
+    "nearby_gold": 13,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.8461538461538461,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 407,
+    "nearby_gold": 13,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.8461538461538461,
+    "closed": true,
+    "influence_flips": 348
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 403,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 356
+   }
+  },
+  {
+   "seed": 10020,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 571,
+    "nearby_gold": 13,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.8461538461538461,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 500,
+    "nearby_gold": 13,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6153846153846154,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 467,
+    "nearby_gold": 13,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6923076923076923,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 497,
+    "nearby_gold": 13,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6153846153846154,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 451,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 433,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true,
+    "influence_flips": 204
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 433,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true,
+    "influence_flips": 207
+   }
+  },
+  {
+   "seed": 10021,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 510,
+    "nearby_gold": 20,
+    "gold_enclosed": 20,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 443,
+    "nearby_gold": 20,
+    "gold_enclosed": 20,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 434,
+    "nearby_gold": 20,
+    "gold_enclosed": 18,
+    "gold_fraction": 0.9,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 390,
+    "nearby_gold": 20,
+    "gold_enclosed": 17,
+    "gold_fraction": 0.85,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 436,
+    "nearby_gold": 20,
+    "gold_enclosed": 19,
+    "gold_fraction": 0.95,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 57,
+    "interior_area": 375,
+    "nearby_gold": 20,
+    "gold_enclosed": 19,
+    "gold_fraction": 0.95,
+    "closed": true,
+    "influence_flips": 251
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 424,
+    "nearby_gold": 20,
+    "gold_enclosed": 19,
+    "gold_fraction": 0.95,
+    "closed": true,
+    "influence_flips": 203
+   }
+  },
+  {
+   "seed": 10022,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 469,
+    "nearby_gold": 14,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.7857142857142857,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 486,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 386,
+    "nearby_gold": 14,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7142857142857143,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 42,
+    "interior_area": 262,
+    "nearby_gold": 14,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.5714285714285714,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 38,
+    "interior_area": 260,
+    "nearby_gold": 14,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.5714285714285714,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 349,
+    "nearby_gold": 14,
+    "gold_enclosed": 14,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 272
+   },
+   "SID5": {
+    "wall_segments": 36,
+    "interior_area": 238,
+    "nearby_gold": 14,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.5714285714285714,
+    "closed": true,
+    "influence_flips": 271
+   }
+  },
+  {
+   "seed": 10023,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 571,
+    "nearby_gold": 19,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.6842105263157895,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 563,
+    "nearby_gold": 19,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.6842105263157895,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 54,
+    "interior_area": 443,
+    "nearby_gold": 19,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.631578947368421,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 59,
+    "interior_area": 472,
+    "nearby_gold": 19,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.631578947368421,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 53,
+    "interior_area": 404,
+    "nearby_gold": 19,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.6842105263157895,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 56,
+    "interior_area": 425,
+    "nearby_gold": 19,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.6842105263157895,
+    "closed": true,
+    "influence_flips": 142
+   },
+   "SID5": {
+    "wall_segments": 56,
+    "interior_area": 425,
+    "nearby_gold": 19,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.6842105263157895,
+    "closed": true,
+    "influence_flips": 142
+   }
+  },
+  {
+   "seed": 10024,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 472,
+    "nearby_gold": 14,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7142857142857143,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 451,
+    "nearby_gold": 14,
+    "gold_enclosed": 14,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 413,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 419,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 426,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 394,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true,
+    "influence_flips": 203
+   },
+   "SID5": {
+    "wall_segments": 59,
+    "interior_area": 394,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true,
+    "influence_flips": 202
+   }
+  },
+  {
+   "seed": 10025,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 615,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 530,
+    "nearby_gold": 12,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.9166666666666666,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 534,
+    "nearby_gold": 12,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.9166666666666666,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 543,
+    "nearby_gold": 12,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.9166666666666666,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 490,
+    "nearby_gold": 12,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.9166666666666666,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 516,
+    "nearby_gold": 12,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.9166666666666666,
+    "closed": true,
+    "influence_flips": 88
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 481,
+    "nearby_gold": 12,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.9166666666666666,
+    "closed": true,
+    "influence_flips": 131
+   }
+  },
+  {
+   "seed": 10026,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 525,
+    "nearby_gold": 10,
+    "gold_enclosed": 10,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 567,
+    "nearby_gold": 10,
+    "gold_enclosed": 10,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 413,
+    "nearby_gold": 10,
+    "gold_enclosed": 10,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 59,
+    "interior_area": 428,
+    "nearby_gold": 10,
+    "gold_enclosed": 10,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 474,
+    "nearby_gold": 10,
+    "gold_enclosed": 10,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 477,
+    "nearby_gold": 10,
+    "gold_enclosed": 10,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 48
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 486,
+    "nearby_gold": 10,
+    "gold_enclosed": 10,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 46
+   }
+  },
+  {
+   "seed": 10027,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 476,
+    "nearby_gold": 14,
+    "gold_enclosed": 14,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 449,
+    "nearby_gold": 14,
+    "gold_enclosed": 14,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 389,
+    "nearby_gold": 14,
+    "gold_enclosed": 14,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 58,
+    "interior_area": 361,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 339,
+    "nearby_gold": 14,
+    "gold_enclosed": 14,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 343,
+    "nearby_gold": 14,
+    "gold_enclosed": 14,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 113
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 346,
+    "nearby_gold": 14,
+    "gold_enclosed": 14,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 111
+   }
+  },
+  {
+   "seed": 10028,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 466,
+    "nearby_gold": 15,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.5333333333333333,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 415,
+    "nearby_gold": 15,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.7333333333333333,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 358,
+    "nearby_gold": 15,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.4,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 366,
+    "nearby_gold": 15,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.6666666666666666,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 292,
+    "nearby_gold": 15,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 307,
+    "nearby_gold": 15,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8,
+    "closed": true,
+    "influence_flips": 323
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 232,
+    "nearby_gold": 15,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.9333333333333333,
+    "closed": true,
+    "influence_flips": 399
+   }
+  },
+  {
+   "seed": 10029,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 526,
+    "nearby_gold": 14,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7142857142857143,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 439,
+    "nearby_gold": 14,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7142857142857143,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 450,
+    "nearby_gold": 14,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.5714285714285714,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 439,
+    "nearby_gold": 14,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6428571428571429,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 58,
+    "interior_area": 424,
+    "nearby_gold": 14,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.5714285714285714,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 420,
+    "nearby_gold": 14,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7142857142857143,
+    "closed": true,
+    "influence_flips": 219
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 420,
+    "nearby_gold": 14,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7142857142857143,
+    "closed": true,
+    "influence_flips": 221
+   }
+  },
+  {
+   "seed": 10030,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 475,
+    "nearby_gold": 17,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.5882352941176471,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 427,
+    "nearby_gold": 17,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.8823529411764706,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 56,
+    "interior_area": 347,
+    "nearby_gold": 17,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.7058823529411765,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 362,
+    "nearby_gold": 17,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.8823529411764706,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 378,
+    "nearby_gold": 17,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.8235294117647058,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 368,
+    "nearby_gold": 17,
+    "gold_enclosed": 16,
+    "gold_fraction": 0.9411764705882353,
+    "closed": true,
+    "influence_flips": 358
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 366,
+    "nearby_gold": 17,
+    "gold_enclosed": 16,
+    "gold_fraction": 0.9411764705882353,
+    "closed": true,
+    "influence_flips": 360
+   }
+  },
+  {
+   "seed": 10031,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 505,
+    "nearby_gold": 12,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.8333333333333334,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 571,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 450,
+    "nearby_gold": 12,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6666666666666666,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 58,
+    "interior_area": 469,
+    "nearby_gold": 12,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.75,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 438,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 459,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 271
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 425,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 306
+   }
+  },
+  {
+   "seed": 10032,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 558,
+    "nearby_gold": 13,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6923076923076923,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 424,
+    "nearby_gold": 13,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.8461538461538461,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 470,
+    "nearby_gold": 13,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6923076923076923,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 483,
+    "nearby_gold": 13,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6923076923076923,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 446,
+    "nearby_gold": 13,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.8461538461538461,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 484,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true,
+    "influence_flips": 168
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 453,
+    "nearby_gold": 13,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.8461538461538461,
+    "closed": true,
+    "influence_flips": 201
+   }
+  },
+  {
+   "seed": 10033,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 571,
+    "nearby_gold": 12,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.5833333333333334,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 524,
+    "nearby_gold": 12,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6666666666666666,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 484,
+    "nearby_gold": 12,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.5833333333333334,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 485,
+    "nearby_gold": 12,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.5833333333333334,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 441,
+    "nearby_gold": 12,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6666666666666666,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 455,
+    "nearby_gold": 12,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6666666666666666,
+    "closed": true,
+    "influence_flips": 184
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 455,
+    "nearby_gold": 12,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6666666666666666,
+    "closed": true,
+    "influence_flips": 184
+   }
+  },
+  {
+   "seed": 10034,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 621,
+    "nearby_gold": 19,
+    "gold_enclosed": 17,
+    "gold_fraction": 0.8947368421052632,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 622,
+    "nearby_gold": 19,
+    "gold_enclosed": 18,
+    "gold_fraction": 0.9473684210526315,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 534,
+    "nearby_gold": 19,
+    "gold_enclosed": 17,
+    "gold_fraction": 0.8947368421052632,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 533,
+    "nearby_gold": 19,
+    "gold_enclosed": 16,
+    "gold_fraction": 0.8421052631578947,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 411,
+    "nearby_gold": 19,
+    "gold_enclosed": 19,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 56,
+    "interior_area": 403,
+    "nearby_gold": 19,
+    "gold_enclosed": 17,
+    "gold_fraction": 0.8947368421052632,
+    "closed": true,
+    "influence_flips": 290
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 335,
+    "nearby_gold": 19,
+    "gold_enclosed": 19,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 362
+   }
+  },
+  {
+   "seed": 10035,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 492,
+    "nearby_gold": 15,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.6666666666666666,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 431,
+    "nearby_gold": 15,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 403,
+    "nearby_gold": 15,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8666666666666667,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 373,
+    "nearby_gold": 15,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 397,
+    "nearby_gold": 15,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8666666666666667,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 405,
+    "nearby_gold": 15,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8666666666666667,
+    "closed": true,
+    "influence_flips": 230
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 417,
+    "nearby_gold": 15,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8666666666666667,
+    "closed": true,
+    "influence_flips": 218
+   }
+  },
+  {
+   "seed": 10036,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 500,
+    "nearby_gold": 10,
+    "gold_enclosed": 5,
+    "gold_fraction": 0.5,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 555,
+    "nearby_gold": 10,
+    "gold_enclosed": 10,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 407,
+    "nearby_gold": 10,
+    "gold_enclosed": 5,
+    "gold_fraction": 0.5,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 446,
+    "nearby_gold": 10,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.6,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 453,
+    "nearby_gold": 10,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.8,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 498,
+    "nearby_gold": 10,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.8,
+    "closed": true,
+    "influence_flips": 205
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 498,
+    "nearby_gold": 10,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.8,
+    "closed": true,
+    "influence_flips": 206
+   }
+  },
+  {
+   "seed": 10037,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 593,
+    "nearby_gold": 21,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.7142857142857143,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 478,
+    "nearby_gold": 21,
+    "gold_enclosed": 20,
+    "gold_fraction": 0.9523809523809523,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 493,
+    "nearby_gold": 21,
+    "gold_enclosed": 16,
+    "gold_fraction": 0.7619047619047619,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 497,
+    "nearby_gold": 21,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.7142857142857143,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 458,
+    "nearby_gold": 21,
+    "gold_enclosed": 20,
+    "gold_fraction": 0.9523809523809523,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 470,
+    "nearby_gold": 21,
+    "gold_enclosed": 20,
+    "gold_fraction": 0.9523809523809523,
+    "closed": true,
+    "influence_flips": 192
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 470,
+    "nearby_gold": 21,
+    "gold_enclosed": 20,
+    "gold_fraction": 0.9523809523809523,
+    "closed": true,
+    "influence_flips": 192
+   }
+  },
+  {
+   "seed": 10038,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 489,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 363,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 366,
+    "nearby_gold": 14,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7142857142857143,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 420,
+    "nearby_gold": 14,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.7857142857142857,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 389,
+    "nearby_gold": 14,
+    "gold_enclosed": 14,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 319,
+    "nearby_gold": 14,
+    "gold_enclosed": 14,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 324
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 318,
+    "nearby_gold": 14,
+    "gold_enclosed": 14,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 328
+   }
+  },
+  {
+   "seed": 10039,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 507,
+    "nearby_gold": 16,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.625,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 517,
+    "nearby_gold": 16,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.625,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 419,
+    "nearby_gold": 16,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.4375,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 419,
+    "nearby_gold": 16,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.4375,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 56,
+    "interior_area": 364,
+    "nearby_gold": 16,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.5,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 379,
+    "nearby_gold": 16,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.625,
+    "closed": true,
+    "influence_flips": 350
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 355,
+    "nearby_gold": 16,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.625,
+    "closed": true,
+    "influence_flips": 377
+   }
+  },
+  {
+   "seed": 10040,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 462,
+    "nearby_gold": 12,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.9166666666666666,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 483,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 348,
+    "nearby_gold": 12,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6666666666666666,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 392,
+    "nearby_gold": 12,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.9166666666666666,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 345,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 345,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 265
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 328,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 282
+   }
+  },
+  {
+   "seed": 10041,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 577,
+    "nearby_gold": 15,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8666666666666667,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 505,
+    "nearby_gold": 15,
+    "gold_enclosed": 15,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 435,
+    "nearby_gold": 15,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.6666666666666666,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 59,
+    "interior_area": 475,
+    "nearby_gold": 15,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 401,
+    "nearby_gold": 15,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.9333333333333333,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 59,
+    "interior_area": 425,
+    "nearby_gold": 15,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.9333333333333333,
+    "closed": true,
+    "influence_flips": 240
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 372,
+    "nearby_gold": 15,
+    "gold_enclosed": 15,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 294
+   }
+  },
+  {
+   "seed": 10042,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 516,
+    "nearby_gold": 17,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.5882352941176471,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 556,
+    "nearby_gold": 17,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.8235294117647058,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 428,
+    "nearby_gold": 17,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.4117647058823529,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 409,
+    "nearby_gold": 17,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.4117647058823529,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 59,
+    "interior_area": 456,
+    "nearby_gold": 17,
+    "gold_enclosed": 16,
+    "gold_fraction": 0.9411764705882353,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 468,
+    "nearby_gold": 17,
+    "gold_enclosed": 16,
+    "gold_fraction": 0.9411764705882353,
+    "closed": true,
+    "influence_flips": 222
+   },
+   "SID5": {
+    "wall_segments": 53,
+    "interior_area": 445,
+    "nearby_gold": 17,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.7058823529411765,
+    "closed": true,
+    "influence_flips": 233
+   }
+  },
+  {
+   "seed": 10043,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 520,
+    "nearby_gold": 15,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.7333333333333333,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 496,
+    "nearby_gold": 15,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.7333333333333333,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 450,
+    "nearby_gold": 15,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 454,
+    "nearby_gold": 15,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 400,
+    "nearby_gold": 15,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 370,
+    "nearby_gold": 15,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8,
+    "closed": true,
+    "influence_flips": 242
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 360,
+    "nearby_gold": 15,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8,
+    "closed": true,
+    "influence_flips": 254
+   }
+  },
+  {
+   "seed": 10044,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 592,
+    "nearby_gold": 17,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.8235294117647058,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 550,
+    "nearby_gold": 17,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.8235294117647058,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 524,
+    "nearby_gold": 17,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.8235294117647058,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 504,
+    "nearby_gold": 17,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.8235294117647058,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 421,
+    "nearby_gold": 17,
+    "gold_enclosed": 16,
+    "gold_fraction": 0.9411764705882353,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 391,
+    "nearby_gold": 17,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.8823529411764706,
+    "closed": true,
+    "influence_flips": 259
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 280,
+    "nearby_gold": 17,
+    "gold_enclosed": 16,
+    "gold_fraction": 0.9411764705882353,
+    "closed": true,
+    "influence_flips": 370
+   }
+  },
+  {
+   "seed": 10045,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 475,
+    "nearby_gold": 14,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7142857142857143,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 434,
+    "nearby_gold": 14,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6428571428571429,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 371,
+    "nearby_gold": 14,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.5714285714285714,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 335,
+    "nearby_gold": 14,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7142857142857143,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 59,
+    "interior_area": 319,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 275,
+    "nearby_gold": 14,
+    "gold_enclosed": 14,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 364
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 240,
+    "nearby_gold": 14,
+    "gold_enclosed": 14,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 402
+   }
+  },
+  {
+   "seed": 10046,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 516,
+    "nearby_gold": 16,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.375,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 490,
+    "nearby_gold": 16,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.5625,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 414,
+    "nearby_gold": 16,
+    "gold_enclosed": 5,
+    "gold_fraction": 0.3125,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 403,
+    "nearby_gold": 16,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.4375,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 41,
+    "interior_area": 301,
+    "nearby_gold": 16,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.5,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 389,
+    "nearby_gold": 16,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8125,
+    "closed": true,
+    "influence_flips": 336
+   },
+   "SID5": {
+    "wall_segments": 42,
+    "interior_area": 237,
+    "nearby_gold": 16,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.5,
+    "closed": true,
+    "influence_flips": 403
+   }
+  },
+  {
+   "seed": 10047,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 559,
+    "nearby_gold": 13,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6153846153846154,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 551,
+    "nearby_gold": 13,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6153846153846154,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 455,
+    "nearby_gold": 13,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6153846153846154,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 486,
+    "nearby_gold": 13,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6153846153846154,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 438,
+    "nearby_gold": 13,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6153846153846154,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 496,
+    "nearby_gold": 13,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6153846153846154,
+    "closed": true,
+    "influence_flips": 77
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 501,
+    "nearby_gold": 13,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6153846153846154,
+    "closed": true,
+    "influence_flips": 72
+   }
+  },
+  {
+   "seed": 10048,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 605,
+    "nearby_gold": 12,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.5,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 566,
+    "nearby_gold": 12,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.5,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 509,
+    "nearby_gold": 12,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.5,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 485,
+    "nearby_gold": 12,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.5,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 428,
+    "nearby_gold": 12,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.5,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 408,
+    "nearby_gold": 12,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.5,
+    "closed": true,
+    "influence_flips": 262
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 391,
+    "nearby_gold": 12,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.5,
+    "closed": true,
+    "influence_flips": 279
+   }
+  },
+  {
+   "seed": 10049,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 519,
+    "nearby_gold": 17,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.5882352941176471,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 515,
+    "nearby_gold": 17,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.5882352941176471,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 57,
+    "interior_area": 391,
+    "nearby_gold": 17,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.5882352941176471,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 446,
+    "nearby_gold": 17,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.5882352941176471,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 433,
+    "nearby_gold": 17,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.5882352941176471,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 457,
+    "nearby_gold": 17,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.5882352941176471,
+    "closed": true,
+    "influence_flips": 99
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 457,
+    "nearby_gold": 17,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.5882352941176471,
+    "closed": true,
+    "influence_flips": 99
+   }
+  },
+  {
+   "seed": 10050,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 604,
+    "nearby_gold": 12,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.9166666666666666,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 552,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 490,
+    "nearby_gold": 12,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.9166666666666666,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 495,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 474,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 472,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 108
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 472,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 108
+   }
+  },
+  {
+   "seed": 10051,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 509,
+    "nearby_gold": 18,
+    "gold_enclosed": 16,
+    "gold_fraction": 0.8888888888888888,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 493,
+    "nearby_gold": 18,
+    "gold_enclosed": 18,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 427,
+    "nearby_gold": 18,
+    "gold_enclosed": 16,
+    "gold_fraction": 0.8888888888888888,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 448,
+    "nearby_gold": 18,
+    "gold_enclosed": 16,
+    "gold_fraction": 0.8888888888888888,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 446,
+    "nearby_gold": 18,
+    "gold_enclosed": 16,
+    "gold_fraction": 0.8888888888888888,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 457,
+    "nearby_gold": 18,
+    "gold_enclosed": 16,
+    "gold_fraction": 0.8888888888888888,
+    "closed": true,
+    "influence_flips": 96
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 459,
+    "nearby_gold": 18,
+    "gold_enclosed": 16,
+    "gold_fraction": 0.8888888888888888,
+    "closed": true,
+    "influence_flips": 96
+   }
+  },
+  {
+   "seed": 10052,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 424,
+    "nearby_gold": 15,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.5333333333333333,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 414,
+    "nearby_gold": 15,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 59,
+    "interior_area": 326,
+    "nearby_gold": 15,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.4666666666666667,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 339,
+    "nearby_gold": 15,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.4666666666666667,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 56,
+    "interior_area": 283,
+    "nearby_gold": 15,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 59,
+    "interior_area": 282,
+    "nearby_gold": 15,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.9333333333333333,
+    "closed": true,
+    "influence_flips": 417
+   },
+   "SID5": {
+    "wall_segments": 59,
+    "interior_area": 255,
+    "nearby_gold": 15,
+    "gold_enclosed": 15,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 449
+   }
+  },
+  {
+   "seed": 10053,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 467,
+    "nearby_gold": 15,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.5333333333333333,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 431,
+    "nearby_gold": 15,
+    "gold_enclosed": 15,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 381,
+    "nearby_gold": 15,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 394,
+    "nearby_gold": 15,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 360,
+    "nearby_gold": 15,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8666666666666667,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 358,
+    "nearby_gold": 15,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8,
+    "closed": true,
+    "influence_flips": 338
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 342,
+    "nearby_gold": 15,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8666666666666667,
+    "closed": true,
+    "influence_flips": 353
+   }
+  },
+  {
+   "seed": 10054,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 489,
+    "nearby_gold": 14,
+    "gold_enclosed": 14,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 425,
+    "nearby_gold": 14,
+    "gold_enclosed": 14,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 401,
+    "nearby_gold": 14,
+    "gold_enclosed": 14,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 350,
+    "nearby_gold": 14,
+    "gold_enclosed": 14,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 56,
+    "interior_area": 350,
+    "nearby_gold": 14,
+    "gold_enclosed": 14,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 372,
+    "nearby_gold": 14,
+    "gold_enclosed": 14,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 86
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 371,
+    "nearby_gold": 14,
+    "gold_enclosed": 14,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 87
+   }
+  },
+  {
+   "seed": 10055,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 549,
+    "nearby_gold": 17,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.8823529411764706,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 524,
+    "nearby_gold": 17,
+    "gold_enclosed": 17,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 485,
+    "nearby_gold": 17,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.8823529411764706,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 484,
+    "nearby_gold": 17,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.8823529411764706,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 441,
+    "nearby_gold": 17,
+    "gold_enclosed": 17,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 443,
+    "nearby_gold": 17,
+    "gold_enclosed": 17,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 202
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 439,
+    "nearby_gold": 17,
+    "gold_enclosed": 17,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 208
+   }
+  },
+  {
+   "seed": 10056,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 481,
+    "nearby_gold": 16,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6875,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 527,
+    "nearby_gold": 16,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6875,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 45,
+    "interior_area": 281,
+    "nearby_gold": 16,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.4375,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 48,
+    "interior_area": 313,
+    "nearby_gold": 16,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.4375,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 51,
+    "interior_area": 307,
+    "nearby_gold": 16,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.625,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 53,
+    "interior_area": 342,
+    "nearby_gold": 16,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.625,
+    "closed": true,
+    "influence_flips": 213
+   },
+   "SID5": {
+    "wall_segments": 53,
+    "interior_area": 340,
+    "nearby_gold": 16,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.625,
+    "closed": true,
+    "influence_flips": 213
+   }
+  },
+  {
+   "seed": 10057,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 520,
+    "nearby_gold": 14,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.42857142857142855,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 471,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 52,
+    "interior_area": 375,
+    "nearby_gold": 14,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.42857142857142855,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 58,
+    "interior_area": 395,
+    "nearby_gold": 14,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.5,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 55,
+    "interior_area": 422,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 440,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true,
+    "influence_flips": 213
+   },
+   "SID5": {
+    "wall_segments": 43,
+    "interior_area": 267,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true,
+    "influence_flips": 295
+   }
+  },
+  {
+   "seed": 10058,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 439,
+    "nearby_gold": 12,
+    "gold_enclosed": 2,
+    "gold_fraction": 0.16666666666666666,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 424,
+    "nearby_gold": 12,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6666666666666666,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 357,
+    "nearby_gold": 12,
+    "gold_enclosed": 2,
+    "gold_fraction": 0.16666666666666666,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 388,
+    "nearby_gold": 12,
+    "gold_enclosed": 5,
+    "gold_fraction": 0.4166666666666667,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 390,
+    "nearby_gold": 12,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.8333333333333334,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 358,
+    "nearby_gold": 12,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.8333333333333334,
+    "closed": true,
+    "influence_flips": 325
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 334,
+    "nearby_gold": 12,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.8333333333333334,
+    "closed": true,
+    "influence_flips": 349
+   }
+  },
+  {
+   "seed": 10059,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 453,
+    "nearby_gold": 13,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6153846153846154,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 499,
+    "nearby_gold": 13,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6153846153846154,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 59,
+    "interior_area": 394,
+    "nearby_gold": 13,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.8461538461538461,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 430,
+    "nearby_gold": 13,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.8461538461538461,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 59,
+    "interior_area": 439,
+    "nearby_gold": 13,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.8461538461538461,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 437,
+    "nearby_gold": 13,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.8461538461538461,
+    "closed": true,
+    "influence_flips": 63
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 437,
+    "nearby_gold": 13,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.8461538461538461,
+    "closed": true,
+    "influence_flips": 66
+   }
+  },
+  {
+   "seed": 10060,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 426,
+    "nearby_gold": 16,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.75,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 357,
+    "nearby_gold": 16,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.9375,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 370,
+    "nearby_gold": 16,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6875,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 363,
+    "nearby_gold": 16,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.625,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 354,
+    "nearby_gold": 16,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.875,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 58,
+    "interior_area": 360,
+    "nearby_gold": 16,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.875,
+    "closed": true,
+    "influence_flips": 259
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 290,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 334
+   }
+  },
+  {
+   "seed": 10061,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 546,
+    "nearby_gold": 13,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6153846153846154,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 544,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 488,
+    "nearby_gold": 13,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6153846153846154,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 459,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 472,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 465,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 94
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 464,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 95
+   }
+  },
+  {
+   "seed": 10062,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 460,
+    "nearby_gold": 13,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.5384615384615384,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 492,
+    "nearby_gold": 13,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.5384615384615384,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 379,
+    "nearby_gold": 13,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.5384615384615384,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 402,
+    "nearby_gold": 13,
+    "gold_enclosed": 3,
+    "gold_fraction": 0.23076923076923078,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 393,
+    "nearby_gold": 13,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.8461538461538461,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 413,
+    "nearby_gold": 13,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.8461538461538461,
+    "closed": true,
+    "influence_flips": 343
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 357,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true,
+    "influence_flips": 402
+   }
+  },
+  {
+   "seed": 10063,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 559,
+    "nearby_gold": 16,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.625,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 531,
+    "nearby_gold": 16,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8125,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 484,
+    "nearby_gold": 16,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.5625,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 431,
+    "nearby_gold": 16,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.5625,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 440,
+    "nearby_gold": 16,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.75,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 446,
+    "nearby_gold": 16,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.75,
+    "closed": true,
+    "influence_flips": 203
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 453,
+    "nearby_gold": 16,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.75,
+    "closed": true,
+    "influence_flips": 196
+   }
+  },
+  {
+   "seed": 10064,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 603,
+    "nearby_gold": 11,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.8181818181818182,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 525,
+    "nearby_gold": 11,
+    "gold_enclosed": 11,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 57,
+    "interior_area": 532,
+    "nearby_gold": 11,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.5454545454545454,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 59,
+    "interior_area": 520,
+    "nearby_gold": 11,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.5454545454545454,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 506,
+    "nearby_gold": 11,
+    "gold_enclosed": 11,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 520,
+    "nearby_gold": 11,
+    "gold_enclosed": 11,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 213
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 488,
+    "nearby_gold": 11,
+    "gold_enclosed": 11,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 247
+   }
+  },
+  {
+   "seed": 10065,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 556,
+    "nearby_gold": 15,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.7333333333333333,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 495,
+    "nearby_gold": 15,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8666666666666667,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 440,
+    "nearby_gold": 15,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.7333333333333333,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 438,
+    "nearby_gold": 15,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.6666666666666666,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 394,
+    "nearby_gold": 15,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 352,
+    "nearby_gold": 15,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8666666666666667,
+    "closed": true,
+    "influence_flips": 329
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 346,
+    "nearby_gold": 15,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8666666666666667,
+    "closed": true,
+    "influence_flips": 336
+   }
+  },
+  {
+   "seed": 10066,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 516,
+    "nearby_gold": 14,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7142857142857143,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 462,
+    "nearby_gold": 14,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.7857142857142857,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 433,
+    "nearby_gold": 14,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7142857142857143,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 455,
+    "nearby_gold": 14,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.5,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 56,
+    "interior_area": 339,
+    "nearby_gold": 14,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.7857142857142857,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 352,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true,
+    "influence_flips": 310
+   },
+   "SID5": {
+    "wall_segments": 59,
+    "interior_area": 318,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true,
+    "influence_flips": 341
+   }
+  },
+  {
+   "seed": 10067,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 486,
+    "nearby_gold": 16,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8125,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 529,
+    "nearby_gold": 16,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8125,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 416,
+    "nearby_gold": 16,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8125,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 413,
+    "nearby_gold": 16,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.75,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 393,
+    "nearby_gold": 16,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.875,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 384,
+    "nearby_gold": 16,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.875,
+    "closed": true,
+    "influence_flips": 196
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 361,
+    "nearby_gold": 16,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.875,
+    "closed": true,
+    "influence_flips": 219
+   }
+  },
+  {
+   "seed": 10068,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 491,
+    "nearby_gold": 12,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.8333333333333334,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 476,
+    "nearby_gold": 12,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.9166666666666666,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 438,
+    "nearby_gold": 12,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.8333333333333334,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 59,
+    "interior_area": 426,
+    "nearby_gold": 12,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.75,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 396,
+    "nearby_gold": 12,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.9166666666666666,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 411,
+    "nearby_gold": 12,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.9166666666666666,
+    "closed": true,
+    "influence_flips": 156
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 410,
+    "nearby_gold": 12,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.9166666666666666,
+    "closed": true,
+    "influence_flips": 157
+   }
+  },
+  {
+   "seed": 10069,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 493,
+    "nearby_gold": 16,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.625,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 421,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 417,
+    "nearby_gold": 16,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.5625,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 404,
+    "nearby_gold": 16,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.375,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 353,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 328,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 377
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 335,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 369
+   }
+  },
+  {
+   "seed": 10070,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 520,
+    "nearby_gold": 18,
+    "gold_enclosed": 16,
+    "gold_fraction": 0.8888888888888888,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 489,
+    "nearby_gold": 18,
+    "gold_enclosed": 18,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 415,
+    "nearby_gold": 18,
+    "gold_enclosed": 16,
+    "gold_fraction": 0.8888888888888888,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 57,
+    "interior_area": 426,
+    "nearby_gold": 18,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6111111111111112,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 53,
+    "interior_area": 381,
+    "nearby_gold": 18,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6111111111111112,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 53,
+    "interior_area": 365,
+    "nearby_gold": 18,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6111111111111112,
+    "closed": true,
+    "influence_flips": 166
+   },
+   "SID5": {
+    "wall_segments": 33,
+    "interior_area": 317,
+    "nearby_gold": 18,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6111111111111112,
+    "closed": true,
+    "influence_flips": 174
+   }
+  },
+  {
+   "seed": 10071,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 488,
+    "nearby_gold": 13,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6153846153846154,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 387,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 420,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 387,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 393,
+    "nearby_gold": 13,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.9230769230769231,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 346,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 346
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 337,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 356
+   }
+  },
+  {
+   "seed": 10072,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 510,
+    "nearby_gold": 11,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.7272727272727273,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 529,
+    "nearby_gold": 11,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.9090909090909091,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 426,
+    "nearby_gold": 11,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.6363636363636364,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 449,
+    "nearby_gold": 11,
+    "gold_enclosed": 5,
+    "gold_fraction": 0.45454545454545453,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 59,
+    "interior_area": 466,
+    "nearby_gold": 11,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.7272727272727273,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 430,
+    "nearby_gold": 11,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.6363636363636364,
+    "closed": true,
+    "influence_flips": 209
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 430,
+    "nearby_gold": 11,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.6363636363636364,
+    "closed": true,
+    "influence_flips": 211
+   }
+  },
+  {
+   "seed": 10073,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 503,
+    "nearby_gold": 16,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.4375,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 411,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 440,
+    "nearby_gold": 16,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6875,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 434,
+    "nearby_gold": 16,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6875,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 59,
+    "interior_area": 423,
+    "nearby_gold": 16,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.875,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 416,
+    "nearby_gold": 16,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.875,
+    "closed": true,
+    "influence_flips": 273
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 345,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 348
+   }
+  },
+  {
+   "seed": 10074,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 481,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 450,
+    "nearby_gold": 12,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.8333333333333334,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 415,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 434,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 436,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 443,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 80
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 434,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 88
+   }
+  },
+  {
+   "seed": 10075,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 454,
+    "nearby_gold": 16,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.5625,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 404,
+    "nearby_gold": 16,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6875,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 348,
+    "nearby_gold": 16,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.4375,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 364,
+    "nearby_gold": 16,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.5625,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 299,
+    "nearby_gold": 16,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.875,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 310,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 421
+   },
+   "SID5": {
+    "wall_segments": 58,
+    "interior_area": 288,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 442
+   }
+  },
+  {
+   "seed": 10076,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 506,
+    "nearby_gold": 18,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.5555555555555556,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 510,
+    "nearby_gold": 18,
+    "gold_enclosed": 16,
+    "gold_fraction": 0.8888888888888888,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 440,
+    "nearby_gold": 18,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.5,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 421,
+    "nearby_gold": 18,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.5,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 435,
+    "nearby_gold": 18,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.8333333333333334,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 396,
+    "nearby_gold": 18,
+    "gold_enclosed": 16,
+    "gold_fraction": 0.8888888888888888,
+    "closed": true,
+    "influence_flips": 336
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 388,
+    "nearby_gold": 18,
+    "gold_enclosed": 16,
+    "gold_fraction": 0.8888888888888888,
+    "closed": true,
+    "influence_flips": 344
+   }
+  },
+  {
+   "seed": 10077,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 588,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 521,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 490,
+    "nearby_gold": 13,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6153846153846154,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 512,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 402,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 59,
+    "interior_area": 363,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 355
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 338,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 381
+   }
+  },
+  {
+   "seed": 10078,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 472,
+    "nearby_gold": 15,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.4,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 431,
+    "nearby_gold": 15,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.4,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 378,
+    "nearby_gold": 15,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.4,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 432,
+    "nearby_gold": 15,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.4,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 314,
+    "nearby_gold": 15,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.5333333333333333,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 352,
+    "nearby_gold": 15,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6,
+    "closed": true,
+    "influence_flips": 287
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 352,
+    "nearby_gold": 15,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6,
+    "closed": true,
+    "influence_flips": 287
+   }
+  },
+  {
+   "seed": 10079,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 490,
+    "nearby_gold": 13,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.9230769230769231,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 431,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 414,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 435,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 395,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 366,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 234
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 276,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 325
+   }
+  },
+  {
+   "seed": 10080,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 468,
+    "nearby_gold": 17,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6470588235294118,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 477,
+    "nearby_gold": 17,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6470588235294118,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 58,
+    "interior_area": 366,
+    "nearby_gold": 17,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6470588235294118,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 336,
+    "nearby_gold": 17,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.7647058823529411,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 57,
+    "interior_area": 395,
+    "nearby_gold": 17,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6470588235294118,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 341,
+    "nearby_gold": 17,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.7647058823529411,
+    "closed": true,
+    "influence_flips": 146
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 341,
+    "nearby_gold": 17,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.7647058823529411,
+    "closed": true,
+    "influence_flips": 146
+   }
+  },
+  {
+   "seed": 10081,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 530,
+    "nearby_gold": 16,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8125,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 511,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 459,
+    "nearby_gold": 16,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8125,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 464,
+    "nearby_gold": 16,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8125,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 435,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 434,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 218
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 344,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 310
+   }
+  },
+  {
+   "seed": 10082,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 503,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 515,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 404,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 59,
+    "interior_area": 419,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 425,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 434,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 96
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 434,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 99
+   }
+  },
+  {
+   "seed": 10083,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 482,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 526,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 379,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 413,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 397,
+    "nearby_gold": 13,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.8461538461538461,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 435,
+    "nearby_gold": 13,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.8461538461538461,
+    "closed": true,
+    "influence_flips": 173
+   },
+   "SID5": {
+    "wall_segments": 59,
+    "interior_area": 421,
+    "nearby_gold": 13,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.8461538461538461,
+    "closed": true,
+    "influence_flips": 190
+   }
+  },
+  {
+   "seed": 10084,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 518,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 516,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 59,
+    "interior_area": 416,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 433,
+    "nearby_gold": 12,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.9166666666666666,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 434,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 385,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 114
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 385,
+    "nearby_gold": 12,
+    "gold_enclosed": 12,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 114
+   }
+  },
+  {
+   "seed": 10085,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 501,
+    "nearby_gold": 15,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.7333333333333333,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 532,
+    "nearby_gold": 15,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 420,
+    "nearby_gold": 15,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 398,
+    "nearby_gold": 15,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 424,
+    "nearby_gold": 15,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 440,
+    "nearby_gold": 15,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6,
+    "closed": true,
+    "influence_flips": 199
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 441,
+    "nearby_gold": 15,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6,
+    "closed": true,
+    "influence_flips": 197
+   }
+  },
+  {
+   "seed": 10086,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 428,
+    "nearby_gold": 11,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.6363636363636364,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 467,
+    "nearby_gold": 11,
+    "gold_enclosed": 11,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 357,
+    "nearby_gold": 11,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.6363636363636364,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 394,
+    "nearby_gold": 11,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.6363636363636364,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 401,
+    "nearby_gold": 11,
+    "gold_enclosed": 11,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 387,
+    "nearby_gold": 11,
+    "gold_enclosed": 11,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 302
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 362,
+    "nearby_gold": 11,
+    "gold_enclosed": 11,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 324
+   }
+  },
+  {
+   "seed": 10087,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 536,
+    "nearby_gold": 14,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6428571428571429,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 526,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 408,
+    "nearby_gold": 14,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6428571428571429,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 418,
+    "nearby_gold": 14,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.7857142857142857,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 422,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 386,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true,
+    "influence_flips": 298
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 384,
+    "nearby_gold": 14,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8571428571428571,
+    "closed": true,
+    "influence_flips": 300
+   }
+  },
+  {
+   "seed": 10088,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 444,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 410,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 377,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 358,
+    "nearby_gold": 13,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.9230769230769231,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 373,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 53,
+    "interior_area": 348,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 191
+   },
+   "SID5": {
+    "wall_segments": 53,
+    "interior_area": 346,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 193
+   }
+  },
+  {
+   "seed": 10089,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 518,
+    "nearby_gold": 16,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.75,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 452,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 441,
+    "nearby_gold": 16,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.75,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 469,
+    "nearby_gold": 16,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.5625,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 400,
+    "nearby_gold": 16,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.9375,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 379,
+    "nearby_gold": 16,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.9375,
+    "closed": true,
+    "influence_flips": 338
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 379,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 341
+   }
+  },
+  {
+   "seed": 10090,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 457,
+    "nearby_gold": 10,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.7,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 475,
+    "nearby_gold": 10,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.9,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 371,
+    "nearby_gold": 10,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.7,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 384,
+    "nearby_gold": 10,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.6,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 351,
+    "nearby_gold": 10,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.9,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 365,
+    "nearby_gold": 10,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.9,
+    "closed": true,
+    "influence_flips": 296
+   },
+   "SID5": {
+    "wall_segments": 59,
+    "interior_area": 362,
+    "nearby_gold": 10,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.9,
+    "closed": true,
+    "influence_flips": 300
+   }
+  },
+  {
+   "seed": 10091,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 618,
+    "nearby_gold": 15,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.6666666666666666,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 604,
+    "nearby_gold": 15,
+    "gold_enclosed": 15,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 509,
+    "nearby_gold": 15,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.6666666666666666,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 514,
+    "nearby_gold": 15,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.6666666666666666,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 520,
+    "nearby_gold": 15,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8666666666666667,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 510,
+    "nearby_gold": 15,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8666666666666667,
+    "closed": true,
+    "influence_flips": 217
+   },
+   "SID5": {
+    "wall_segments": 59,
+    "interior_area": 508,
+    "nearby_gold": 15,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8666666666666667,
+    "closed": true,
+    "influence_flips": 219
+   }
+  },
+  {
+   "seed": 10092,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 526,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 455,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 459,
+    "nearby_gold": 16,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.9375,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 377,
+    "nearby_gold": 16,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.9375,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 418,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 415,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 107
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 415,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 107
+   }
+  },
+  {
+   "seed": 10093,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 465,
+    "nearby_gold": 13,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6923076923076923,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 432,
+    "nearby_gold": 13,
+    "gold_enclosed": 13,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 395,
+    "nearby_gold": 13,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.8461538461538461,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 392,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 414,
+    "nearby_gold": 13,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.9230769230769231,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 409,
+    "nearby_gold": 13,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.9230769230769231,
+    "closed": true,
+    "influence_flips": 225
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 405,
+    "nearby_gold": 13,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.9230769230769231,
+    "closed": true,
+    "influence_flips": 228
+   }
+  },
+  {
+   "seed": 10094,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 695,
+    "nearby_gold": 16,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.875,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 634,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 602,
+    "nearby_gold": 16,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8125,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 602,
+    "nearby_gold": 16,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8125,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 554,
+    "nearby_gold": 16,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.875,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 574,
+    "nearby_gold": 16,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.875,
+    "closed": true,
+    "influence_flips": 173
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 574,
+    "nearby_gold": 16,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.875,
+    "closed": true,
+    "influence_flips": 171
+   }
+  },
+  {
+   "seed": 10095,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 443,
+    "nearby_gold": 16,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6875,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 417,
+    "nearby_gold": 16,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.75,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 383,
+    "nearby_gold": 16,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6875,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 367,
+    "nearby_gold": 16,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.625,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 316,
+    "nearby_gold": 16,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8125,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 336,
+    "nearby_gold": 16,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8125,
+    "closed": true,
+    "influence_flips": 179
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 336,
+    "nearby_gold": 16,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8125,
+    "closed": true,
+    "influence_flips": 179
+   }
+  },
+  {
+   "seed": 10096,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 549,
+    "nearby_gold": 15,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 414,
+    "nearby_gold": 15,
+    "gold_enclosed": 15,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 456,
+    "nearby_gold": 15,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.6666666666666666,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 397,
+    "nearby_gold": 15,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.6666666666666666,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 351,
+    "nearby_gold": 15,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.9333333333333333,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 371,
+    "nearby_gold": 15,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.9333333333333333,
+    "closed": true,
+    "influence_flips": 307
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 291,
+    "nearby_gold": 15,
+    "gold_enclosed": 15,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 387
+   }
+  },
+  {
+   "seed": 10097,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 535,
+    "nearby_gold": 16,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.375,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 481,
+    "nearby_gold": 16,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.5,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 56,
+    "interior_area": 395,
+    "nearby_gold": 16,
+    "gold_enclosed": 4,
+    "gold_fraction": 0.25,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 58,
+    "interior_area": 402,
+    "nearby_gold": 16,
+    "gold_enclosed": 4,
+    "gold_fraction": 0.25,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 54,
+    "interior_area": 361,
+    "nearby_gold": 16,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.375,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 59,
+    "interior_area": 402,
+    "nearby_gold": 16,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.375,
+    "closed": true,
+    "influence_flips": 136
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 291,
+    "nearby_gold": 16,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8125,
+    "closed": true,
+    "influence_flips": 340
+   }
+  },
+  {
+   "seed": 10098,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 514,
+    "nearby_gold": 16,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.5625,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 414,
+    "nearby_gold": 16,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6875,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 419,
+    "nearby_gold": 16,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.625,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 429,
+    "nearby_gold": 16,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.625,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 423,
+    "nearby_gold": 16,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.75,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 431,
+    "nearby_gold": 16,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.75,
+    "closed": true,
+    "influence_flips": 218
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 432,
+    "nearby_gold": 16,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.75,
+    "closed": true,
+    "influence_flips": 218
+   }
+  },
+  {
+   "seed": 10099,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 412,
+    "nearby_gold": 14,
+    "gold_enclosed": 1,
+    "gold_fraction": 0.07142857142857142,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 431,
+    "nearby_gold": 14,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.5,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 330,
+    "nearby_gold": 14,
+    "gold_enclosed": 1,
+    "gold_fraction": 0.07142857142857142,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 361,
+    "nearby_gold": 14,
+    "gold_enclosed": 3,
+    "gold_fraction": 0.21428571428571427,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 289,
+    "nearby_gold": 14,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7142857142857143,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 346,
+    "nearby_gold": 14,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7142857142857143,
+    "closed": true,
+    "influence_flips": 399
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 307,
+    "nearby_gold": 14,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7142857142857143,
+    "closed": true,
+    "influence_flips": 440
+   }
+  },
+  {
+   "seed": 10100,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 574,
+    "nearby_gold": 16,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.9375,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 568,
+    "nearby_gold": 16,
+    "gold_enclosed": 16,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 495,
+    "nearby_gold": 16,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.75,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 479,
+    "nearby_gold": 16,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.75,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 59,
+    "interior_area": 509,
+    "nearby_gold": 16,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.9375,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 508,
+    "nearby_gold": 16,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.9375,
+    "closed": true,
+    "influence_flips": 168
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 508,
+    "nearby_gold": 16,
+    "gold_enclosed": 15,
+    "gold_fraction": 0.9375,
+    "closed": true,
+    "influence_flips": 168
+   }
+  },
+  {
+   "seed": 10101,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 473,
+    "nearby_gold": 12,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6666666666666666,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 425,
+    "nearby_gold": 12,
+    "gold_enclosed": 7,
+    "gold_fraction": 0.5833333333333334,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 49,
+    "interior_area": 337,
+    "nearby_gold": 12,
+    "gold_enclosed": 2,
+    "gold_fraction": 0.16666666666666666,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 56,
+    "interior_area": 414,
+    "nearby_gold": 12,
+    "gold_enclosed": 2,
+    "gold_fraction": 0.16666666666666666,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 335,
+    "nearby_gold": 12,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.75,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 343,
+    "nearby_gold": 12,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.75,
+    "closed": true,
+    "influence_flips": 337
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 336,
+    "nearby_gold": 12,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.75,
+    "closed": true,
+    "influence_flips": 346
+   }
+  },
+  {
+   "seed": 10102,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 499,
+    "nearby_gold": 15,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8666666666666667,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 443,
+    "nearby_gold": 15,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8666666666666667,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 397,
+    "nearby_gold": 15,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.7333333333333333,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 366,
+    "nearby_gold": 15,
+    "gold_enclosed": 9,
+    "gold_fraction": 0.6,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 366,
+    "nearby_gold": 15,
+    "gold_enclosed": 15,
+    "gold_fraction": 1.0,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 339,
+    "nearby_gold": 15,
+    "gold_enclosed": 15,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 319
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 279,
+    "nearby_gold": 15,
+    "gold_enclosed": 15,
+    "gold_fraction": 1.0,
+    "closed": true,
+    "influence_flips": 382
+   }
+  },
+  {
+   "seed": 10103,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 517,
+    "nearby_gold": 13,
+    "gold_enclosed": 2,
+    "gold_fraction": 0.15384615384615385,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 553,
+    "nearby_gold": 13,
+    "gold_enclosed": 8,
+    "gold_fraction": 0.6153846153846154,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 447,
+    "nearby_gold": 13,
+    "gold_enclosed": 6,
+    "gold_fraction": 0.46153846153846156,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 446,
+    "nearby_gold": 13,
+    "gold_enclosed": 4,
+    "gold_fraction": 0.3076923076923077,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 372,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 368,
+    "nearby_gold": 13,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.7692307692307693,
+    "closed": true,
+    "influence_flips": 349
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 344,
+    "nearby_gold": 13,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.8461538461538461,
+    "closed": true,
+    "influence_flips": 375
+   }
+  },
+  {
+   "seed": 10104,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 454,
+    "nearby_gold": 15,
+    "gold_enclosed": 12,
+    "gold_fraction": 0.8,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 425,
+    "nearby_gold": 15,
+    "gold_enclosed": 13,
+    "gold_fraction": 0.8666666666666667,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 360,
+    "nearby_gold": 15,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.6666666666666666,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 365,
+    "nearby_gold": 15,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.6666666666666666,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 347,
+    "nearby_gold": 15,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.9333333333333333,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 355,
+    "nearby_gold": 15,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.9333333333333333,
+    "closed": true,
+    "influence_flips": 271
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 355,
+    "nearby_gold": 15,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.9333333333333333,
+    "closed": true,
+    "influence_flips": 272
+   }
+  },
+  {
+   "seed": 10105,
+   "G": {
+    "wall_segments": 60,
+    "interior_area": 496,
+    "nearby_gold": 18,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6111111111111112,
+    "closed": true
+   },
+   "GI": {
+    "wall_segments": 60,
+    "interior_area": 469,
+    "nearby_gold": 18,
+    "gold_enclosed": 14,
+    "gold_fraction": 0.7777777777777778,
+    "closed": true
+   },
+   "S": {
+    "wall_segments": 60,
+    "interior_area": 430,
+    "nearby_gold": 18,
+    "gold_enclosed": 10,
+    "gold_fraction": 0.5555555555555556,
+    "closed": true
+   },
+   "SD": {
+    "wall_segments": 60,
+    "interior_area": 352,
+    "nearby_gold": 18,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6111111111111112,
+    "closed": true
+   },
+   "SI": {
+    "wall_segments": 60,
+    "interior_area": 416,
+    "nearby_gold": 18,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6111111111111112,
+    "closed": true
+   },
+   "SID": {
+    "wall_segments": 60,
+    "interior_area": 423,
+    "nearby_gold": 18,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6111111111111112,
+    "closed": true,
+    "influence_flips": 109
+   },
+   "SID5": {
+    "wall_segments": 60,
+    "interior_area": 412,
+    "nearby_gold": 18,
+    "gold_enclosed": 11,
+    "gold_fraction": 0.6111111111111112,
+    "closed": true,
+    "influence_flips": 121
+   }
+  }
+ ],
+ "summary": {
+  "n_maps": 106,
+  "closed": {
+   "G": 106,
+   "GI": 106,
+   "S": 106,
+   "SD": 106,
+   "SI": 106,
+   "SID": 106,
+   "SID5": 106
+  },
+  "primary": {
+   "mean": 0.007171292816263316,
+   "ci95": [
+    -0.007939902419163942,
+    0.02228248805169057
+   ],
+   "ci90": [
+    -0.005511317470613133,
+    0.019853903103139763
+   ],
+   "a_higher": 17,
+   "b_higher": 4,
+   "n": 106,
+   "verdict": "tie"
+  },
+  "mechanism_flips": {
+   "mean": 22.0188679245283,
+   "ci95": [
+    15.218562562786477,
+    28.819173286270125
+   ],
+   "ci90": [
+    16.311468781637842,
+    27.72626706741876
+   ],
+   "a_higher": 75,
+   "b_higher": 15,
+   "n": 106
+  },
+  "secondary": {
+   "SID_minus_G": {
+    "mean": 0.14706557137846932,
+    "ci95": [
+     0.11500868619193139,
+     0.17912245656500725
+    ],
+    "ci90": [
+     0.1201606855969107,
+     0.17397045716002793
+    ],
+    "a_higher": 75,
+    "b_higher": 9,
+    "n": 106
+   },
+   "SID_minus_S": {
+    "mean": 0.18869199855968943,
+    "ci95": [
+     0.15723472027410018,
+     0.22014927684527869
+    ],
+    "ci90": [
+     0.16229035428428418,
+     0.2150936428350947
+    ],
+    "a_higher": 86,
+    "b_higher": 1,
+    "n": 106
+   },
+   "SID_minus_SI": {
+    "mean": 0.01756320527970449,
+    "ci95": [
+     0.0047703591366600635,
+     0.030356051422748918
+    ],
+    "ci90": [
+     0.006826352266792204,
+     0.028300058292616777
+    ],
+    "a_higher": 17,
+    "b_higher": 6,
+    "n": 106
+   },
+   "SI_minus_S": {
+    "mean": 0.17112879327998495,
+    "ci95": [
+     0.1405460084837547,
+     0.2017115780762152
+    ],
+    "ci90": [
+     0.14546109889743458,
+     0.19679648766253532
+    ],
+    "a_higher": 84,
+    "b_higher": 2,
+    "n": 106
+   },
+   "GI_minus_G": {
+    "mean": 0.13148366146642915,
+    "ci95": [
+     0.09970385393129108,
+     0.1632634690015672
+    ],
+    "ci90": [
+     0.10481132299943828,
+     0.15815599993342003
+    ],
+    "a_higher": 69,
+    "b_higher": 7,
+    "n": 106
+   },
+   "SID_minus_G_area": {
+    "mean": -110.58490566037736,
+    "ci95": [
+     -119.07793560447992,
+     -102.0918757162748
+    ],
+    "ci90": [
+     -117.71298436346343,
+     -103.45682695729128
+    ],
+    "a_higher": 0,
+    "b_higher": 106,
+    "n": 106
+   }
+  }
+ },
+ "data_sha256": "683fc64e3232ebcfd63a6edd0ac648294686a8e8545bd5cd2aa45b44323c84e4"
+}

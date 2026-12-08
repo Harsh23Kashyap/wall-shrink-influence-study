@@ -1,0 +1,100 @@
+{
+ "pairs": [
+  {
+   "name": "ink on parchment",
+   "fg": "#241c18",
+   "bg": "#f4efe4",
+   "kind": "text"
+  },
+  {
+   "name": "muted ink on parchment",
+   "fg": "#5e5249",
+   "bg": "#f4efe4",
+   "kind": "text"
+  },
+  {
+   "name": "plum on parchment",
+   "fg": "#771188",
+   "bg": "#f4efe4",
+   "kind": "text"
+  },
+  {
+   "name": "hairline rule on parchment",
+   "fg": "#8a7f74",
+   "bg": "#f4efe4",
+   "kind": "ui"
+  },
+  {
+   "name": "white on plum button",
+   "fg": "#ffffff",
+   "bg": "#771188",
+   "kind": "text"
+  },
+  {
+   "name": "ink on raised sheet",
+   "fg": "#241c18",
+   "bg": "#ebe4d6",
+   "kind": "text"
+  },
+  {
+   "name": "plum on raised sheet",
+   "fg": "#771188",
+   "bg": "#ebe4d6",
+   "kind": "text"
+  },
+  {
+   "name": "muted ink on raised sheet",
+   "fg": "#5e5249",
+   "bg": "#ebe4d6",
+   "kind": "text"
+  },
+  {
+   "name": "dark: paper text",
+   "fg": "#ece4d8",
+   "bg": "#1d1820",
+   "kind": "text"
+  },
+  {
+   "name": "dark: muted text",
+   "fg": "#b5a99c",
+   "bg": "#1d1820",
+   "kind": "text"
+  },
+  {
+   "name": "dark: plum light",
+   "fg": "#d9a3e3",
+   "bg": "#1d1820",
+   "kind": "text"
+  },
+  {
+   "name": "dark: button text on plum light",
+   "fg": "#1d1820",
+   "bg": "#d9a3e3",
+   "kind": "text"
+  },
+  {
+   "name": "dark: hairline rule",
+   "fg": "#7a6f66",
+   "bg": "#1d1820",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: text on raised sheet",
+   "fg": "#ece4d8",
+   "bg": "#28222b",
+   "kind": "text"
+  },
+  {
+   "name": "dark: plum on raised sheet",
+   "fg": "#d9a3e3",
+   "bg": "#28222b",
+   "kind": "text"
+  },
+  {
+   "name": "dark: muted on raised sheet",
+   "fg": "#b5a99c",
+   "bg": "#28222b",
+   "kind": "text"
+  }
+ ]
+}

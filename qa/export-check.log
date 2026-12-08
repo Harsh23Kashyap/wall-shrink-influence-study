@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/wallbuild-case-10006-SID5-vs-SID.json"
+exit 0
+export check PASS
+
